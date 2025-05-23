@@ -1,0 +1,6 @@
+Language: Proto
+BasedOnStyle: Chromium
+ColumnLimit: 0
+IndentWidth: 4
+#连续的赋值语句以 = 为中心对齐
+AlignConsecutiveAssignments: true

@@ -1,0 +1,102 @@
+syntax = "proto3";
+package pb;
+
+enum LeaveRoomReason  //枚举消息类型
+{
+    Unknow         = 0;
+    ServerConnLost = 1;
+    ClientConnLost = 2;
+    Kick           = 3;  // 业务逻辑被提出房间
+    MultiOnline    = 4;  // 多端互斥被踢下线
+}
+
+// 上传到服务端的数据
+message Upstream {
+    // 模块名称、请求的路径(必填)
+    string path = 1;
+    // 协议名称(必填)
+    string bodyName = 3;
+    // 用json或proto做序列化后的协议内容(必填)
+    bytes body = 4;
+    // 用户ID(必填)
+    string uid = 6;
+    // 进入房间及房间相关的请求时，roomId必填
+    string roomId = 7;
+    // 三端标识 pc mobile web(必填)
+    string userAgent = 9;
+    // 请求序列号(选填)
+    int64 seq = 8;
+    // 数据内容的编码格式，json或protobuf(忽略)
+    string contentType = 2;
+    // 在服务测连接的ID(忽略)
+    string connId = 5;
+    // 租户id(忽略)
+    int64 tentantID = 10;
+}
+
+// 服务端下发的数据
+message Downstream {
+    // 模块名称(请求的路径)
+    string path = 8;
+    // 数据内容的编码格式 (json或protobuf)
+    string contentType = 1;
+    // 协议名称
+    string bodyName = 2;
+    // 用json或proto做序列化后的协议内容.
+    bytes body = 3;
+    // 在服务测连接的ID
+    string connId = 4;
+    string uid    = 5;
+    string roomId = 6;
+    // 回传的请求序列号
+    int64 seq = 7;
+    // 三端标识 pc mobile web
+    string userAgent = 9;
+    // 租户id(忽略)
+    int64 tentantID = 10;
+}
+
+// 进入模块房间
+// 只有先进入模块房间才能请求模块协议
+message EnterRoom {
+    // 进入房间的用户UID (选填、仅下行使用)
+    string uid       = 1;
+    string userAgent = 2;
+    // 自定义数据,json或proto序列化后再赋值
+    string extraStr  = 3;
+    bytes extraBytes = 4;
+}
+
+// 离开模块房间
+message LeaveRoom {
+    // 进入房间的用户UID (选填、仅下行使用)
+    string uid = 1;
+    // 退出房间的原因
+    LeaveRoomReason reason = 2;
+    string userAgent       = 3;
+    // 自定义数据,json或proto序列化后再赋值
+    string extraStr  = 4;
+    bytes extraBytes = 5;
+}
+
+message Ping {
+    int64 timestamp = 1;
+}
+
+// 原样返回ping的body,保持ping与pong协议结构体一致
+message Pong {
+    // 填充ping的时间戳，用于探测延迟
+    int64 timestamp = 1;
+}
+
+// 透传协议
+message Passthrough {
+    string from       = 1;  // 发送者uid
+    string fromConnID = 2;  // 发送者连接ID
+    string to         = 3;  // 接收者uid
+    string toConnID   = 4;  // 限制接收的连接ID
+    double extraFloat = 6;  // 扩展字段
+    int64 extraInt    = 7;  // 扩展字段
+    string extraStr   = 8;  // 扩展字段
+    bytes extraBytes  = 9;  // 扩展字段
+}

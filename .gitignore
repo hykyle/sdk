@@ -1,0 +1,15 @@
+/libcocos2dxlua
+/.vscode
+/.idea
+.DS_Store
+pkg
+bin
+__debug_bin
+conf
+conf_template
+.svn
+go.sum
+/data
+/convert.sh
+/convertClient.bat
+/convert.bat
