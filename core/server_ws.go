@@ -7,7 +7,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/gorilla/websocket"
-	"github.com/kyle-hy/component/config/cors"
+	"github.com/kyle-hy/component/config/corscfg"
 	"github.com/kyle-hy/component/middleware/mwcors"
 	"github.com/kyle-hy/sdk/utils/ginlog"
 	"github.com/kyle-hy/zlog"
@@ -48,7 +48,7 @@ func NewWSServer() *WSServer {
 	e.Use(gin.Recovery())
 	e.Use(ginlog.GinLogger(nil))
 	// 是否启用跨域配置
-	if strings.ToLower(cors.C.CORSCfg.OpenCORS) == "true" {
+	if strings.ToLower(corscfg.C.CORSCfg.OpenCORS) == "true" {
 		e.Use(mwcors.CORS())
 	}
 	return &WSServer{
