@@ -1,6 +1,6 @@
 package options
 
-import "github.com/kyle-hy/sdk/core/concurrency"
+import "github.com/hykyle/sdk/core/concurrency"
 
 // CCOptions 并发控制器选项
 type CCOptions struct {

@@ -5,7 +5,7 @@ import (
 	"hash/crc32"
 	"sync/atomic"
 
-	"github.com/kyle-hy/sdk/core/utils"
+	"github.com/hykyle/sdk/core/utils"
 )
 
 // PoolSelector 协程分派选择器接口

@@ -1,7 +1,7 @@
 package sender
 
 import (
-	"github.com/kyle-hy/sdk/core/pb"
+	"github.com/hykyle/sdk/core/pb"
 )
 
 // Sender 下行数据发送者

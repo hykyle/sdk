@@ -1,8 +1,8 @@
 package core
 
 import (
-	"github.com/kyle-hy/sdk/core/concurrency"
-	"github.com/kyle-hy/sdk/core/utils"
+	"github.com/hykyle/sdk/core/concurrency"
+	"github.com/hykyle/sdk/core/utils"
 )
 
 // InitOptions 初始化选项

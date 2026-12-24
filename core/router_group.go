@@ -4,8 +4,8 @@ import (
 	"path"
 
 	"github.com/gin-gonic/gin"
-	"github.com/kyle-hy/sdk/core/utils"
-	"github.com/kyle-hy/sdk/utils/ginlog"
+	"github.com/hykyle/sdk/core/utils"
+	"github.com/hykyle/sdk/utils/ginlog"
 )
 
 // RouterGroupWrap gin路由的扩展

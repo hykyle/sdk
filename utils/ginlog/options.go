@@ -1,7 +1,7 @@
 package ginlog
 
 import (
-	"github.com/kyle-hy/sdk/core/utils"
+	"github.com/hykyle/sdk/core/utils"
 )
 
 // Options gin库日志选项

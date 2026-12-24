@@ -3,8 +3,8 @@ package ccuid
 import (
 	"sync"
 
-	"github.com/kyle-hy/sdk/core/concurrency"
-	"github.com/kyle-hy/sdk/inst/options"
+	"github.com/hykyle/sdk/core/concurrency"
+	"github.com/hykyle/sdk/inst/options"
 )
 
 // 全局唯一变量，共同使用一个并发控制器

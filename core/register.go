@@ -1,9 +1,9 @@
 package core
 
 import (
-	"github.com/kyle-hy/sdk/core/codec"
-	"github.com/kyle-hy/sdk/core/concurrency"
-	"github.com/kyle-hy/sdk/core/utils"
+	"github.com/hykyle/sdk/core/codec"
+	"github.com/hykyle/sdk/core/concurrency"
+	"github.com/hykyle/sdk/core/utils"
 )
 
 // Register 请求注册对象接口

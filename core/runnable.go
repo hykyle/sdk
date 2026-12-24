@@ -4,10 +4,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/kyle-hy/sdk/core/codec"
-	"github.com/kyle-hy/sdk/core/pb"
-	"github.com/kyle-hy/sdk/errors"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/sdk/core/codec"
+	"github.com/hykyle/sdk/core/pb"
+	"github.com/hykyle/sdk/errors"
+	"github.com/hykyle/zlog"
 	"go.uber.org/zap"
 )
 

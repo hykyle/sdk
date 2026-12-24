@@ -6,8 +6,8 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kyle-hy/sdk/core/concurrency/internal/monitor"
-	"github.com/kyle-hy/sdk/core/utils"
+	"github.com/hykyle/sdk/core/concurrency/internal/monitor"
+	"github.com/hykyle/sdk/core/utils"
 )
 
 const defaultPoolSize = 4096

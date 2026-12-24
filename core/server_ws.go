@@ -7,10 +7,10 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/gorilla/websocket"
-	"github.com/kyle-hy/component/config/corscfg"
-	"github.com/kyle-hy/component/middleware/mwcors"
-	"github.com/kyle-hy/sdk/utils/ginlog"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/component/config/corscfg"
+	"github.com/hykyle/component/middleware/mwcors"
+	"github.com/hykyle/sdk/utils/ginlog"
+	"github.com/hykyle/zlog"
 	"go.uber.org/atomic"
 )
 

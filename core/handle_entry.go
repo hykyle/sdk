@@ -1,8 +1,8 @@
 package core
 
 import (
-	"github.com/kyle-hy/sdk/core/codec"
-	"github.com/kyle-hy/sdk/core/concurrency"
+	"github.com/hykyle/sdk/core/codec"
+	"github.com/hykyle/sdk/core/concurrency"
 )
 
 // HandleFunc 处理函数定义

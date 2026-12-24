@@ -6,9 +6,9 @@ import (
 	"sync"
 	"syscall"
 
-	"github.com/kyle-hy/sdk/core/user"
-	"github.com/kyle-hy/sdk/core/utils"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/sdk/core/user"
+	"github.com/hykyle/sdk/core/utils"
+	"github.com/hykyle/zlog"
 	"go.uber.org/zap"
 )
 

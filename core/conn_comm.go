@@ -4,9 +4,9 @@ import (
 	"time"
 
 	"github.com/golang/protobuf/proto"
-	"github.com/kyle-hy/sdk/core/codec"
-	"github.com/kyle-hy/sdk/core/pb"
-	"github.com/kyle-hy/sdk/core/user"
+	"github.com/hykyle/sdk/core/codec"
+	"github.com/hykyle/sdk/core/pb"
+	"github.com/hykyle/sdk/core/user"
 )
 
 // 通用常量

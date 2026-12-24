@@ -5,10 +5,10 @@ import (
 	"hash/crc32"
 	"sync"
 
-	"github.com/kyle-hy/sdk/core/codec"
-	"github.com/kyle-hy/sdk/core/pb"
-	"github.com/kyle-hy/sdk/core/utils"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/sdk/core/codec"
+	"github.com/hykyle/sdk/core/pb"
+	"github.com/hykyle/sdk/core/utils"
+	"github.com/hykyle/zlog"
 	"go.uber.org/atomic"
 	"go.uber.org/zap"
 )

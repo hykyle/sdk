@@ -3,7 +3,7 @@ package utils
 import (
 	"context"
 
-	"github.com/kyle-hy/sdk/core/pb"
+	"github.com/hykyle/sdk/core/pb"
 	"go.uber.org/zap"
 )
 

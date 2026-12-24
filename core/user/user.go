@@ -4,8 +4,8 @@ import (
 	"hash/crc32"
 	"sync"
 
-	"github.com/kyle-hy/sdk/core/sender"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/sdk/core/sender"
+	"github.com/hykyle/zlog"
 	"go.uber.org/atomic"
 	"go.uber.org/zap"
 )

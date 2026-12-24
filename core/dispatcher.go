@@ -3,13 +3,13 @@ package core
 import (
 	"context"
 
-	"github.com/kyle-hy/sdk/core/concurrency"
-	"github.com/kyle-hy/sdk/core/pb"
-	"github.com/kyle-hy/sdk/core/sender"
-	"github.com/kyle-hy/sdk/core/user"
-	"github.com/kyle-hy/sdk/core/utils"
-	"github.com/kyle-hy/sdk/errors"
-	"github.com/kyle-hy/zlog"
+	"github.com/hykyle/sdk/core/concurrency"
+	"github.com/hykyle/sdk/core/pb"
+	"github.com/hykyle/sdk/core/sender"
+	"github.com/hykyle/sdk/core/user"
+	"github.com/hykyle/sdk/core/utils"
+	"github.com/hykyle/sdk/errors"
+	"github.com/hykyle/zlog"
 	"go.uber.org/zap"
 
 	"github.com/golang/protobuf/proto"
